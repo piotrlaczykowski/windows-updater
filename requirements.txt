@@ -1,7 +1,7 @@
 altgraph==0.17.4
 bottle==0.12.25
 bottle-websocket==0.2.9
-certifi==2024.2.2
+certifi==2026.10.18
 cffi==1.16.0
 charset-normalizer==3.3.2
 Eel==0.16.0
