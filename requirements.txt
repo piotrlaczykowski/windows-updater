@@ -1,5 +1,5 @@
 altgraph==0.17.4
-bottle==0.12.25
+bottle==0.13.5
 bottle-websocket==0.2.9
 certifi==2024.2.2
 cffi==1.16.0
