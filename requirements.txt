@@ -4,7 +4,7 @@ bottle-websocket==0.2.9
 certifi==2024.2.2
 cffi==1.16.0
 charset-normalizer==3.3.2
-Eel==0.16.0
+Eel==0.18.2
 future==1.0.0
 gevent==24.2.1
 gevent-websocket==0.10.1
